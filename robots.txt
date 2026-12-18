@@ -1,0 +1,9 @@
+# Reklama Master — https://reklamamaster.uz/
+# Search engines and AI assistants are welcome to read and cite this site.
+# A Markdown summary of the whole site is at /llms.txt
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes
+Allow: /
+
+Sitemap: https://reklamamaster.uz/sitemap.xml
